@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EARTHGUARD AI helps identify waste from photos and suggests practical environmental solutions.">
+  <title>EARTHGUARD AI | Understand Waste. Protect Earth.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="EARTHGUARD AI home">
+      <span class="brand-mark">E</span>
+      <span>EARTHGUARD <b>AI</b></span>
+    </a>
+    <span class="top-note">A smarter step toward a cleaner planet</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> AI-POWERED ENVIRONMENTAL ASSISTANT</div>
+      <h1>Turn waste into<br><span>better decisions.</span></h1>
+      <p class="hero-copy">Upload a photo of waste. EARTHGUARD AI will examine what is visible, explain possible environmental effects, and suggest practical ways to reuse, recycle, dispose of, and prevent it.</p>
+      <div class="hero-tags"><span>♻ Waste identification</span><span>🌱 Practical solutions</span><span>🌍 Environmental awareness</span></div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div><span class="step">STEP 01</span><h2>Upload a waste photograph</h2></div>
+        <span class="format-note">JPG · PNG · WEBP · Max 8 MB</span>
+      </div>
+
+      <label class="upload-zone" id="uploadZone" for="imageInput">
+        <input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp">
+        <span class="upload-icon">↑</span>
+        <strong>Choose an image to get started</strong>
+        <span class="muted">Click to browse your device, or drag and drop a photo here.</span>
+        <span class="browse-button">Choose photograph</span>
+      </label>
+
+      <div class="preview-panel hidden" id="previewPanel">
+        <div class="preview-head"><strong>Selected photograph</strong><button class="text-button" id="removeButton" type="button">Remove image</button></div>
+        <img id="imagePreview" alt="Preview of the selected waste photograph">
+        <div class="file-name" id="fileName"></div>
+      </div>
+
+      <div class="action-row">
+        <button id="analyzeButton" class="primary-button" type="button" disabled>Analyze photograph <span>→</span></button>
+        <p class="privacy-note">Your image is sent to the AI service for analysis. Avoid uploading people or private information.</p>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="resultsSection" class="results hidden">
+      <div class="results-title">
+        <div><span class="step">STEP 02</span><h2>Your environmental report</h2></div>
+        <span class="result-mark">✓ Analysis complete</span>
+      </div>
+      <div class="report-card">
+        <div class="report-top"><span class="report-icon">🌿</span><div><strong>EARTHGUARD AI REPORT</strong><small>Photo-based guidance · Review before taking action</small></div></div>
+        <div id="analysisOutput" class="analysis-output"></div>
+        <div class="report-foot">AI results are estimates based on visible details. Check the material and local disposal guidance before acting.</div>
+      </div>
+      <button id="newAnalysisButton" class="secondary-button" type="button">Analyze another photograph</button>
+    </section>
+
+    <section class="how-section">
+      <span class="step">OUR PURPOSE</span>
+      <h2>Small actions. Cleaner communities.</h2>
+      <div class="purpose-grid">
+        <article><span>01</span><h3>Understand</h3><p>Learn what waste may be present and why it matters.</p></article>
+        <article><span>02</span><h3>Choose better</h3><p>Explore safer reuse, recycling, and disposal choices.</p></article>
+        <article><span>03</span><h3>Prevent</h3><p>Discover practical habits that can reduce waste.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>EARTHGUARD AI</span><span>Learn · Act · Protect</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
